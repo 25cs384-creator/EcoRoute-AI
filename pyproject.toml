@@ -1,0 +1,14 @@
+[project]
+name = "ecoroute-ai-backend"
+version = "1.0.0"
+description = "EcoRoute AI - AI-Powered Smart Waste Collection and Multi-Vehicle Route Optimization Backend (SIH 2026 - Team Sophrosyne)"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "sqlalchemy>=2.0.35",
+    "pydantic>=2.9.0",
+    "pyjwt>=2.9.0",
+    "python-multipart>=0.0.12",
+    "numpy>=2.1.0",
+]
