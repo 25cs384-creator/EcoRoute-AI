@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --eco-forest: #14532d;
+    --eco-emerald: #10b981;
+    --eco-emerald-dark: #059669;
+    --eco-mint: #d1fae5;
+    --eco-bg: #f8fafc;
+  }
+
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #1f2937;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  }
+}
+
+.leaflet-container {
+  font-family: "Inter", system-ui, sans-serif;
+  z-index: 10;
+  background-color: #e8f0eb;
+}
+
+@media print {
+  aside, header, .no-print {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}
