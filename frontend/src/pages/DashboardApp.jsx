@@ -103,8 +103,11 @@ export default function DashboardApp({ user, onLogout }) {
 
   // Real-time WebSocket sync
   useEffect(() => {
-    const proto = window.location.protocol === "https:" ? "wss" : "ws";
-    const wsUrl = `${proto}://${window.location.host}/ws/realtime`;
+    const rawApiUrl = (import.meta.env.VITE_API_URL || "").trim().replace(/\/+$/, "");
+    const wsBase = rawApiUrl
+      ? rawApiUrl.replace(/^http/, "ws")
+      : `${window.location.protocol === "https:" ? "wss" : "ws"}://${window.location.host}`;
+    const wsUrl = `${wsBase}/ws/realtime`;
     let ws;
     let alive = true;
 
